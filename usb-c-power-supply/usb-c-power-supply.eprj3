@@ -31,8 +31,8 @@
         "name": "USB_C Power Supply",
         "board": "da36789126a95a9b",
         "source": "",
-        "version": "1797610476853",
-        "updateTime": 1797610476853
+        "version": "1797611619760",
+        "updateTime": 1797611619760
       }
     },
     "sheets": {
@@ -42,8 +42,8 @@
         "schematic_uuid": "475f391acfdc29f9",
         "zIndex": 1,
         "source": "",
-        "version": "1797610456796",
-        "updateTime": 1797610456796
+        "version": "1797611619760",
+        "updateTime": 1797611619760
       }
     },
     "pcbs": {
